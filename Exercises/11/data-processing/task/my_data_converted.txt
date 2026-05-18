@@ -1,0 +1,10 @@
+Firstname,Lastname
+Beat,Meier
+,
+Barbara,Suter
+Roland,Berger
+Harry,Potter
+Weasly,Ginny
+Draco,Malfoy
+,
+Rubeous,Hagrid
